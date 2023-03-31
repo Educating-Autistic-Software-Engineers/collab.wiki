@@ -1,1 +1,1 @@
-https://www.figma.com/file/RQPFnEVSBKrcSVsNcS0uBV/IS---collaboration-station?node-id=95-249&t=TWTnHiUh8RwViCLE-0
+https://www.figma.com/file/RQPFnEVSBKrcSVsNcS0uBV/IS---collaboration-station?node-id=372-1769&t=TWTnHiUh8RwViCLE-0
